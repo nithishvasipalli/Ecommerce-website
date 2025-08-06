@@ -1,0 +1,138 @@
+/* DetailedProduct.css */
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #f4f7fa;
+  color: #2c3e50; /* Default text color */
+}
+
+.product-detail-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.product-detail-card {
+  display: flex;
+  flex-direction: column; /* 🆕 vertical layout */
+  align-items: center;
+  gap: 20px;
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.08);
+  max-width: 600px;
+  width: 100%;
+  margin-top: 30px;
+  position: relative;
+}
+
+
+.product-detail-image-section {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.product-detail-image {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+  background-color: #f0f0f0;
+  padding: 10px;
+}
+
+.product-detail-info {
+  min-width: 300px;
+}
+
+.product-detail-name {
+  font-size: 26px;
+  color: #2c3e50; /* Dark slate blue-gray */
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.product-detail-price {
+  font-size: 20px;
+  color: #1e88e5; /* Soft professional blue */
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.product-detail-qty {
+  font-size: 16px;
+  color: #4a4a4a; /* Deep gray */
+  margin-bottom: 10px;
+}
+
+.qty-adjust-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin: 10px 0 20px 0;
+}
+
+.qty-btn {
+  padding: 8px 14px;
+  font-size: 18px;
+  background-color: #1e88e5;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.qty-btn:hover {
+  background-color: #1565c0;
+}
+
+.qty-value {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
+.product-detail-button {
+  padding: 12px 20px;
+  background-color: #43a047; 
+  color: white;
+  border: none;
+  font-size: 15px;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.product-detail-button:hover {
+  background-color: #2e7d32;
+}
+
+.product-card-cart-icon {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  cursor: pointer;
+}
+
+.cart-count-badge {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background-color: red;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 50%;
+}
+
+

@@ -1,0 +1,119 @@
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #f4f7fa;
+}
+
+.dashboard-container {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  position: relative;
+  padding-top: 20px;
+}
+
+.dashboard-nav {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-bottom: 30px;
+  background-color: #ffffff;
+  padding: 15px 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.nav-links {
+  display: flex;
+  gap: 50px;
+}
+
+.dashboard-link {
+  text-decoration: none;
+  color: #007bff;
+  font-weight: bold;
+  font-size: 16px;
+  padding: 8px 30px;
+  border-radius: 6px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.dashboard-link:hover {
+  background-color: #007bff;
+  color: white;
+}
+
+.dashboard-content {
+  background-color: #fff;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.dashboard-cart-icon {
+  position: fixed;
+  top: 20px;
+  right: 25px;
+  cursor: pointer;
+  z-index: 999;
+}
+
+.dashboard-container {
+  padding: 30px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1976d2;
+  padding: 10px 30px;
+  color: white;
+}
+
+.nav-center {
+  display: flex;
+  gap: 30px;
+  margin: auto;
+  font-size: 18px;
+}
+
+.nav-center a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.cart-icon {
+  position: relative;
+  color: white;
+}
+
+
+/* ✅ Fixed floating cart icon in top-right with badge */
+.fixed-cart-icon {
+  position: fixed;
+  top: 20px;
+  right: 25px;
+  z-index: 1000;
+  cursor: pointer;
+}
+
+.cart-count-badge {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background-color: red;
+  color: white;
+  border-radius: 50%;
+  padding: 2px 6px;
+  font-size: 12px;
+  font-weight: bold;
+  line-height: 1;
+}
+
+
+
+
+

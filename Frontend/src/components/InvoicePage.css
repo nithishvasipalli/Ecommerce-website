@@ -1,0 +1,119 @@
+/* InvoicePage.css */
+
+.invoice-container {
+  max-width: 800px;
+  margin: 50px auto;
+  background-color: #ffffff;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", sans-serif;
+  color: #333;
+}
+
+.invoice-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #1e88e5;
+}
+
+.invoice-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.invoice-table th,
+.invoice-table td {
+  padding: 14px 12px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+.invoice-table th {
+  background-color: #f4f6f9;
+  font-weight: 600;
+  color: #555;
+}
+
+.invoice-table tr:hover {
+  background-color: #f1f1f1;
+}
+
+.total-label {
+  text-align: right;
+  font-weight: bold;
+  font-size: 1rem;
+  background-color: #f9fafc;
+}
+
+.total-amount {
+  font-weight: bold;
+  color: #388e3c;
+  font-size: 1.05rem;
+  background-color: #f9fafc;
+}
+
+.empty-message {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #777;
+  margin-top: 20px;
+}
+
+.pay-now-container {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+.pay-now-button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.pay-now-button:hover {
+  background-color: #0056b3;
+}
+
+.qty-btn {
+  padding: 4px 10px;
+  font-size: 16px;
+  margin: 0 6px;
+  border: 1px solid #ccc;
+  background-color: #f0f0f0;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.qty-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.qty-value {
+  font-weight: bold;
+  font-size: 16px;
+  min-width: 24px;
+  display: inline-block;
+  text-align: center;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: red;
+}
+
+.delete-btn:hover {
+  transform: scale(1.2);
+}
